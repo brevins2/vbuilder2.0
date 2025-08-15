@@ -1,0 +1,26 @@
+case 'Essay Questions':
+case 'Case Studies':
+case 'Annotated Texts':
+case 'Debates':
+case 'Mind Maps':
+case 'Data Analysis':
+case 'Presentations':
+case 'Translation Assignments':
+case 'Survey-Based':
+case 'Interview Assignments':
+case 'Lab Reports':
+    return (
+        <div className="space-y-4">
+            <div className="my-4">
+                <RichtextEditor
+                    initialValue={answer || ''}
+                    onEditorChange={(content) => handleOptionChange(index, content)}
+                />
+            </div>
+            {q.suggestedLength && (
+                <Typography variant="caption" color="textSecondary">
+                    Suggested length: {q.suggestedLength}
+                </Typography>
+            )}
+        </div>
+    );
